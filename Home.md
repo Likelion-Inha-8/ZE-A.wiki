@@ -5,4 +5,4 @@ Welcome to the ZE-A wiki!
 
 ## 2. Team 소개
 
-## 3. 
+## 3. 개발일지
