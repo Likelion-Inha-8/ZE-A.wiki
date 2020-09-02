@@ -11,7 +11,8 @@ Welcome to the ZE-A wiki!
 
 ## 3. 개발일지
 
-> 1주차
+<p><i class="icon-bookmark-empty"></i> <strong>Note</strong></p> <ul class="List_Note"> <li>내용</li> <li>내용</li> </ul>
+
 <아이디어 회의>
 1. 미팅/헌팅 웹
 2. 개발자(대학생 프로젝트) 구인구직 사이트
