@@ -3,6 +3,8 @@ Welcome to the ZE-A wiki!
 
 ## 1. Project 소개
 소상공인을 위한 재능기부 사이트 
+* [프로젝트](https://www.notion.so/f64b026a0fca47f28b1931a8e7e22a8f)
+
 
 ## 2. Team 소개
 * 팀 명: 재민이와 아이들
