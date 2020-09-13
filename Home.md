@@ -15,5 +15,5 @@ Welcome to the ZE-A wiki!
 
 * [1 주차](https://github.com/Likelion-Inha-8/ZE-A/issues/3)
 * [2 주차](https://github.com/Likelion-Inha-8/ZE-A/issues/7#issue-697943122)
-* [2.5 주차] (https://github.com/Likelion-Inha-8/ZE-A/issues/10#issue-700551835) 
+* [2.5 주차](https://github.com/Likelion-Inha-8/ZE-A/issues/10#issue-700551835) 
 
